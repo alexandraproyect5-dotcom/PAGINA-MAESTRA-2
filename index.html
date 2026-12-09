@@ -1,0 +1,667 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OKTØ — Experiencias Digitales</title>
+  <meta name="description" content="Transformamos ideas en páginas web modernas, atractivas y funcionales. Diseñamos espacios digitales que representan la esencia de tu marca.">
+  <meta name="theme-color" content="#060e22">
+
+  <link rel="icon" type="image/png" href="images/brand/favicon-okto.png" sizes="256x256">
+  <link rel="apple-touch-icon" href="images/brand/favicon-okto.png">
+
+  <!-- Fonts: Local Satoshi Variable + Google Fonts DM Serif Display Italic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="cursor-circle" id="cursorCircle" aria-hidden="true"></div>
+
+  <!-- ======================================================================
+       CINEMATIC PRELOADER CURTAIN (davidecarusio-inspired intro)
+       ====================================================================== -->
+  <div class="site-loader" id="siteLoader" aria-hidden="true">
+    <div class="site-loader_glow"></div>
+    <div class="site-loader_lockup">
+      <div class="site-loader_logo">
+        <img class="site-loader_octo" src="images/brand/logo-okto-icon.png" alt="">
+        <img class="site-loader_bubbles" src="images/brand/logo-okto-bubbles.png" alt="">
+        <img class="site-loader_logo-base" src="images/brand/logo-okto-word.png" alt="">
+        <img class="site-loader_logo-top" src="images/brand/logo-okto-word.png" alt="">
+      </div>
+      <span class="okto-tagline okto-tagline--loader">HACEMOS TU WEB REALIDAD</span>
+    </div>
+    <div class="site-loader_meta">EXPERIENCIAS DIGITALES QUE CONECTAN</div>
+    <div class="site-loader_bar"><span></span></div>
+  </div>
+
+  <!-- ======================================================================
+       HEADER / FLOATING GLASSMORPHIC NAVBAR
+       ====================================================================== -->
+  <header class="header" id="siteHeader">
+    <nav class="navbar" aria-label="Primary navigation">
+      <!-- Brand Logo -->
+      <a href="#top" class="navbar-brand" aria-label="OKTØ Inicio">
+        <img src="images/brand/logo-okto.png" alt="OKTØ" width="847" height="263" decoding="async" fetchpriority="high">
+      </a>
+
+      <!-- Desktop Menu -->
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="#como-lo-hacemos">Cómo lo hacemos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#resultados">Resultados</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#showreel">Showreel</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#por-que-okto">¿Por qué nosotros?</a>
+        </li>
+      </ul>
+
+      <!-- Right Hamburger (Mobile) -->
+      <div class="navbar-right">
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Fullscreen Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-label="Navegación móvil">
+    <a href="#como-lo-hacemos">Cómo lo hacemos <span>↗</span></a>
+    <a href="#resultados">Resultados <span>↗</span></a>
+    <a href="#showreel">Showreel <span>↗</span></a>
+    <a href="#por-que-okto">¿Por qué nosotros? <span>↗</span></a>
+  </div>
+
+  <main id="top">
+
+    <!-- ====================================================================
+         CONTENEDOR CONTINUO: HERO + STORYTELLING (DEGRADADO SIN CORTES)
+         ==================================================================== -->
+    <div class="hero-story-wrap">
+      <div class="hero-bg" aria-hidden="true">
+        <img class="hero-gradient-img" src="images/backgrounds/hero-gradient.jpg" alt="">
+        <canvas id="heroFlowCanvas" class="hero-flow-canvas"></canvas>
+        <div class="hero-grain"></div>
+        <div class="hero-fade-to-black"></div>
+      </div>
+
+    <!-- ====================================================================
+         SECTION 1: HERO
+         ==================================================================== -->
+    <section class="hero-block">
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title" data-split-hero="chars">
+            Creamos experiencias digitales que conectan.
+          </h1>
+
+          <p class="hero-sub" data-split-hero="words" style="margin-bottom: 0;">
+            Transformamos ideas en páginas web modernas, atractivas y funcionales. Diseñamos espacios digitales que representan la esencia de tu marca, conectan con tus clientes y llevan tu negocio al siguiente nivel.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         NUEVA SECCIÓN: STORYTELLING INTERACTIVO (¿CÓMO LO HACEMOS?)
+         ==================================================================== -->
+    <section class="story-section" id="como-lo-hacemos" aria-labelledby="storyHeading">
+      <!-- Pista de scroll fijada (sticky): Intro + 5 fases aparecen una sobre otra -->
+      <div class="story-runway" id="storyRunway">
+        <div class="story-sticky-viewport">
+          <div class="container story-sticky-inner">
+            <!-- Fase 0 (Apertura): ¿Cómo lo hacemos? -->
+            <div class="story-intro-slide is-active" id="storyIntroSlide">
+              <h2 class="story-heading" id="storyHeading">
+                ¿Cómo lo hacemos?
+              </h2>
+              <p class="story-lead">
+                No creemos en las páginas web hechas por hacer. Cada proyecto comienza entendiendo un negocio, descubriendo su esencia y encontrando la mejor manera de convertirla en una experiencia digital.
+              </p>
+            </div>
+
+            <!-- Fases 1 a 5: Texto izquierda + Gráfica derecha -->
+            <div class="story-deck-layout is-upcoming" id="storyDeckLayout">
+              <!-- Columna izquierda: 5 Etapas superpuestas -->
+              <div class="story-deck-texts" id="storySteps">
+                <!-- Etapa 01 -->
+                <article class="story-step is-active" data-story-step="0">
+                  <h3 class="story-step_title">
+                    Conocemos <mark>tu negocio</mark>
+                  </h3>
+                  <p class="story-step_text">
+                    Antes de diseñar, <strong>escuchamos</strong>. Conocemos tu marca, su historia, sus objetivos, sus productos y aquello que la hace diferente.
+                  </p>
+                </article>
+
+                <!-- Etapa 02 -->
+                <article class="story-step is-upcoming" data-story-step="1">
+                  <h3 class="story-step_title">
+                    Analizamos y <mark>estrategizamos</mark>
+                  </h3>
+                  <p class="story-step_text">
+                    Estudiamos tu público, identificamos sus necesidades, analizamos a tu competencia y descubrimos las <strong>oportunidades para destacar</strong> en el entorno digital.
+                  </p>
+                </article>
+
+                <!-- Etapa 03 -->
+                <article class="story-step is-upcoming" data-story-step="2">
+                  <h3 class="story-step_title">
+                    Definimos <mark>la experiencia</mark>
+                  </h3>
+                  <p class="story-step_text">
+                    Convertimos toda esa información en una <strong>estrategia</strong>. Definimos la estructura, el contenido, la navegación y el estilo visual que mejor representan tu negocio.
+                  </p>
+                </article>
+
+                <!-- Etapa 04 -->
+                <article class="story-step is-upcoming" data-story-step="3">
+                  <h3 class="story-step_title">
+                    Diseñamos y <mark>desarrollamos</mark>
+                  </h3>
+                  <p class="story-step_text">
+                    Transformamos la estrategia en una <strong>página web</strong>. Creamos una experiencia visual atractiva, intuitiva, funcional y adaptada a todos los dispositivos.
+                  </p>
+                </article>
+
+                <!-- Etapa 05 -->
+                <article class="story-step is-upcoming" data-story-step="4">
+                  <h3 class="story-step_title">
+                    Lanzamos tu marca <mark>al mundo digital</mark>
+                  </h3>
+                  <p class="story-step_text">
+                    El resultado es mucho más que una página web: es una <strong>herramienta diseñada para comunicar, conectar</strong> con tus clientes y hacer crecer tu negocio.
+                  </p>
+                </article>
+              </div>
+
+              <!-- Columna derecha: 5 Escenas gráficas superpuestas sincronizadas -->
+              <aside class="story-visual-col" aria-hidden="true">
+                <div class="story-stage">
+                  <div class="story-stage_canvas">
+                    <!-- Escena 01: Descubrimiento / Esencia de marca -->
+                    <div class="story-scene is-active" data-story-scene="0">
+                      <svg viewBox="0 0 360 300" fill="none">
+                        <defs>
+                          <radialGradient id="stGlow1" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#0e62ff" stop-opacity="0.35"/>
+                            <stop offset="100%" stop-color="#082567" stop-opacity="0"/>
+                          </radialGradient>
+                        </defs>
+                        <circle cx="180" cy="150" r="118" fill="url(#stGlow1)"/>
+                        <circle cx="180" cy="150" r="110" stroke="rgba(255,255,255,0.09)" stroke-dasharray="3 6"/>
+                        <circle cx="180" cy="150" r="76" stroke="rgba(255,69,0,0.38)" stroke-width="1.2"/>
+                        <circle cx="180" cy="150" r="42" stroke="rgba(255,215,0,0.65)" stroke-width="1.4"/>
+                        <circle cx="180" cy="150" r="10" fill="#7cf5c8"/>
+                        <path d="M180 28v24M180 248v24M58 150h24M278 150h24" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+                        <circle cx="234" cy="96" r="5" fill="#0e62ff"/>
+                        <circle cx="116" cy="196" r="4" fill="#ffffff" fill-opacity="0.7"/>
+                        <circle cx="246" cy="190" r="3.5" fill="#7cf5c8" fill-opacity="0.8"/>
+                      </svg>
+                    </div>
+
+                    <!-- Escena 02: Análisis y Estrategia -->
+                    <div class="story-scene is-upcoming" data-story-scene="1">
+                      <svg viewBox="0 0 360 300" fill="none">
+                        <defs>
+                          <linearGradient id="stGrad2" x1="0" y1="1" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#082567"/>
+                            <stop offset="55%" stop-color="#0e62ff"/>
+                            <stop offset="100%" stop-color="#7cf5c8"/>
+                          </linearGradient>
+                        </defs>
+                        <g stroke="rgba(255,255,255,0.08)" stroke-width="1">
+                          <path d="M52 70h256M52 120h256M52 170h256M52 220h256"/>
+                          <path d="M96 52v192M160 52v192M224 52v192M288 52v192"/>
+                        </g>
+                        <path d="M56 218 C105 212 132 168 176 154 C216 140 242 98 298 68" stroke="url(#stGrad2)" stroke-width="3" stroke-linecap="round"/>
+                        <circle cx="176" cy="154" r="6" fill="#060c18" stroke="#0e62ff" stroke-width="2"/>
+                        <circle cx="240" cy="108" r="6" fill="#060c18" stroke="#7cf5c8" stroke-width="2"/>
+                        <circle cx="298" cy="68" r="14" stroke="#7cf5c8" stroke-opacity="0.35" stroke-width="1.5"/>
+                        <circle cx="298" cy="68" r="6" fill="#7cf5c8"/>
+                      </svg>
+                    </div>
+
+                    <!-- Escena 03: Definición de Experiencia / Arquitectura -->
+                    <div class="story-scene is-upcoming" data-story-scene="2">
+                      <svg viewBox="0 0 360 300" fill="none">
+                        <rect x="130" y="48" width="100" height="42" rx="10" stroke="#7cf5c8" stroke-width="1.5" fill="rgba(255,215,0,0.08)"/>
+                        <rect x="44" y="138" width="84" height="38" rx="9" stroke="rgba(255,255,255,0.28)" fill="rgba(255,255,255,0.03)"/>
+                        <rect x="138" y="138" width="84" height="38" rx="9" stroke="#0e62ff" stroke-width="1.5" fill="rgba(255,69,0,0.12)"/>
+                        <rect x="232" y="138" width="84" height="38" rx="9" stroke="rgba(255,255,255,0.28)" fill="rgba(255,255,255,0.03)"/>
+                        <rect x="90" y="218" width="180" height="36" rx="9" stroke="rgba(255,69,0,0.5)" fill="rgba(128,0,32,0.22)"/>
+                        <path d="M180 90v48M180 114H86v24M180 114h94v24M180 176v42" stroke="rgba(255,255,255,0.32)" stroke-width="1.2"/>
+                        <circle cx="180" cy="114" r="3.5" fill="#7cf5c8"/>
+                        <circle cx="180" cy="196" r="3.5" fill="#0e62ff"/>
+                      </svg>
+                    </div>
+
+                    <!-- Escena 04: Diseño y Desarrollo Multi-dispositivo -->
+                    <div class="story-scene is-upcoming" data-story-scene="3">
+                      <svg viewBox="0 0 360 300" fill="none">
+                        <rect x="44" y="62" width="212" height="148" rx="14" stroke="rgba(255,255,255,0.3)" stroke-width="1.4" fill="rgba(255,255,255,0.03)"/>
+                        <path d="M44 90h212" stroke="rgba(255,255,255,0.14)"/>
+                        <circle cx="62" cy="76" r="3" fill="#0e62ff"/>
+                        <circle cx="74" cy="76" r="3" fill="#7cf5c8"/>
+                        <circle cx="86" cy="76" r="3" fill="rgba(255,255,255,0.3)"/>
+                        <rect x="64" y="108" width="110" height="12" rx="6" fill="rgba(255,255,255,0.75)"/>
+                        <rect x="64" y="130" width="84" height="8" rx="4" fill="rgba(255,255,255,0.25)"/>
+                        <rect x="64" y="152" width="70" height="24" rx="12" fill="#0e62ff"/>
+                        <rect x="226" y="114" width="88" height="132" rx="16" stroke="#7cf5c8" stroke-width="1.6" fill="#060c18"/>
+                        <rect x="242" y="136" width="56" height="44" rx="8" fill="rgba(255,69,0,0.24)" stroke="rgba(255,69,0,0.6)"/>
+                        <rect x="242" y="192" width="56" height="8" rx="4" fill="rgba(255,255,255,0.6)"/>
+                        <rect x="242" y="208" width="38" height="8" rx="4" fill="rgba(255,215,0,0.75)"/>
+                      </svg>
+                    </div>
+
+                    <!-- Escena 05: Lanzamiento al Mundo Digital (Cohete saliendo de la órbita) -->
+                    <div class="story-scene is-upcoming" data-story-scene="4">
+                      <svg viewBox="0 0 360 300" fill="none">
+                        <defs>
+                          <radialGradient id="stPlanetGlow" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#0e62ff" stop-opacity="0.34"/>
+                            <stop offset="60%" stop-color="#082567" stop-opacity="0.16"/>
+                            <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+                          </radialGradient>
+                          <linearGradient id="stRocketTrail" x1="0" y1="1" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#082567" stop-opacity="0.1"/>
+                            <stop offset="45%" stop-color="#0e62ff" stop-opacity="0.85"/>
+                            <stop offset="100%" stop-color="#7cf5c8" stop-opacity="1"/>
+                          </linearGradient>
+                          <linearGradient id="stFlame" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#ffffff"/>
+                            <stop offset="35%" stop-color="#7cf5c8"/>
+                            <stop offset="100%" stop-color="#0e62ff" stop-opacity="0"/>
+                          </linearGradient>
+                        </defs>
+
+                        <!-- Estrellas sutiles -->
+                        <circle cx="62" cy="54" r="1.5" fill="#ffffff" fill-opacity="0.5"/>
+                        <circle cx="136" cy="40" r="1.2" fill="#7cf5c8" fill-opacity="0.7"/>
+                        <circle cx="316" cy="112" r="1.6" fill="#ffffff" fill-opacity="0.55"/>
+                        <circle cx="298" cy="222" r="1.3" fill="#0e62ff" fill-opacity="0.65"/>
+                        <circle cx="192" cy="76" r="1.1" fill="#ffffff" fill-opacity="0.4"/>
+
+                        <!-- Planeta / Horizonte y anillos orbitales -->
+                        <circle cx="72" cy="272" r="126" fill="url(#stPlanetGlow)"/>
+                        <circle cx="72" cy="272" r="158" stroke="rgba(255,255,255,0.1)" stroke-dasharray="3 6" stroke-width="1.2"/>
+                        <circle cx="72" cy="272" r="118" stroke="rgba(255,69,0,0.42)" stroke-width="1.3"/>
+                        <circle cx="72" cy="272" r="82" fill="#0d0407" stroke="rgba(255,215,0,0.45)" stroke-width="1.4"/>
+
+                        <!-- Trayectoria de escape saliendo de la órbita -->
+                        <path d="M98 158 C154 152 198 134 252 84" stroke="url(#stRocketTrail)" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M126 154 C174 146 210 126 248 88" stroke="#7cf5c8" stroke-opacity="0.35" stroke-width="8" stroke-linecap="round" filter="blur(4px)"/>
+                        <circle cx="144" cy="150" r="4" fill="#0d0407" stroke="#0e62ff" stroke-width="1.8"/>
+                        <circle cx="204" cy="124" r="3.5" fill="#7cf5c8"/>
+
+                        <!-- Cohete minimalista orientado hacia fuera de la órbita -->
+                        <g class="story-rocket" transform="translate(264 72) rotate(44)">
+                          <path class="story-rocket-flame" d="M0 18 C-6 28 -4 40 0 48 C4 40 6 28 0 18 Z" fill="url(#stFlame)"/>
+                          <path d="M-8 6 L-17 17 L-8 15 Z" fill="#0e62ff"/>
+                          <path d="M8 6 L17 17 L8 15 Z" fill="#0e62ff"/>
+                          <path d="M0 -28 C9 -18 11 -4 9 14 L-9 14 C-11 -4 -9 -18 0 -28 Z" fill="#ffffff"/>
+                          <path d="M0 -28 C4.5 -22 7 -15 8 -10 L-8 -10 C-7 -15 -4.5 -22 0 -28 Z" fill="#7cf5c8"/>
+                          <circle cx="0" cy="-2" r="4.2" fill="#061022" stroke="#0e62ff" stroke-width="1.6"/>
+                          <rect x="-5.5" y="14" width="11" height="4" rx="1.5" fill="#0e62ff"/>
+                        </g>
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div> <!-- /hero-story-wrap -->
+
+    <!-- ====================================================================
+         NUESTROS RESULTADOS: DUAL-ROW BROWSER SHOWCASE MARQUEE
+         ==================================================================== -->
+    <section class="panorama-section" id="resultados" aria-labelledby="resultadosHeading">
+      <div class="container">
+        <div class="panorama-header reveal">
+          <h2 class="panorama-heading" id="resultadosHeading">
+            NUESTROS RESULTADOS
+          </h2>
+        </div>
+      </div>
+
+      <div class="showcase-wall" aria-label="Galería de proyectos web en video">
+        <!-- Fila 1: deslizamiento hacia la izquierda (diferentes momentos de cada web) -->
+        <div class="showcase-row">
+          <div class="showcase-track showcase-track--left">
+            <a class="showcase-card" href="https://benedet.vercel.app/" target="_blank" rel="noopener" aria-label="Visitar Corporación Educativa Benedetti">
+              <div class="showcase-media">
+                <video data-autoplay data-clip-start="0.00" data-clip-end="0.25" muted loop playsinline preload="none">
+                  <source src="videos/benedec.mp4" type="video/mp4">
+                </video>
+              </div>
+            </a>
+
+            <a class="showcase-card" href="https://drvictor-delta.vercel.app/" target="_blank" rel="noopener" aria-label="Visitar Dr. VicSmile">
+              <div class="showcase-media">
+                <video data-autoplay data-clip-start="0.00" data-clip-end="0.25" muted loop playsinline preload="none">
+                  <source src="videos/doc-vic.mp4" type="video/mp4">
+                </video>
+              </div>
+            </a>
+
+            <a class="showcase-card" href="https://benedet.vercel.app/" target="_blank" rel="noopener" aria-label="Visitar Corporación Educativa Benedetti">
+              <div class="showcase-media">
+                <video data-autoplay data-clip-start="0.26" data-clip-end="0.50" muted loop playsinline preload="none">
+                  <source src="videos/benedec.mp4" type="video/mp4">
+                </video>
+              </div>
+            </a>
+
+            <a class="showcase-card" href="https://drvictor-delta.vercel.app/" target="_blank" rel="noopener" aria-label="Visitar Dr. VicSmile">
+              <div class="showcase-media">
+                <video data-autoplay data-clip-start="0.26" data-clip-end="0.50" muted loop playsinline preload="none">
+                  <source src="videos/doc-vic.mp4" type="video/mp4">
+                </video>
+              </div>
+            </a>
+
+            <!-- Duplicado para loop infinito continuo -->
+            <a class="showcase-card" href="https://benedet.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <div class="showcase-media">
+                <video data-autoplay data-clip-start="0.00" data-clip-end="0.25" muted loop playsinline preload="none">
+                  <source src="videos/benedec.mp4" type="video/mp4">
+                </video>
+              </div>
+            </a>
+
+            <a class="showcase-card" href="https://drvictor-delta.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <div class="showcase-media">
+                <video data-autoplay data-clip-start="0.00" data-clip-end="0.25" muted loop playsinline preload="none">
+                  <source src="videos/doc-vic.mp4" type="video/mp4">
+                </video>
+              </div>
+            </a>
+
+            <a class="showcase-card" href="https://benedet.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <div class="showcase-media">
+                <video data-autoplay data-clip-start="0.26" data-clip-end="0.50" muted loop playsinline preload="none">
+                  <source src="videos/benedec.mp4" type="video/mp4">
+                </video>
+              </div>
+            </a>
+
+            <a class="showcase-card" href="https://drvictor-delta.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <div class="showcase-media">
+                <video data-autoplay data-clip-start="0.26" data-clip-end="0.50" muted loop playsinline preload="none">
+                  <source src="videos/doc-vic.mp4" type="video/mp4">
+                </video>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Fila 2: deslizamiento en sentido contrario (facetas posteriores de cada web) -->
+        <div class="showcase-row">
+          <div class="showcase-track showcase-track--right">
+            <a class="showcase-card" href="https://drvictor-delta.vercel.app/" target="_blank" rel="noopener" aria-label="Visitar Dr. VicSmile">
+              <div class="showcase-media">
+                <video data-autoplay data-clip-start="0.51" data-clip-end="0.75" muted loop playsinline preload="none">
+                  <source src="videos/doc-vic.mp4" type="video/mp4">
+                </video>
+              </div>
+            </a>
+
+            <a class="showcase-card" href="https://benedet.vercel.app/" target="_blank" rel="noopener" aria-label="Visitar Corporación Educativa Benedetti">
+              <div class="showcase-media">
+                <video data-autoplay data-clip-start="0.51" data-clip-end="0.75" muted loop playsinline preload="none">
+                  <source src="videos/benedec.mp4" type="video/mp4">
+                </video>
+              </div>
+            </a>
+
+            <a class="showcase-card" href="https://drvictor-delta.vercel.app/" target="_blank" rel="noopener" aria-label="Visitar Dr. VicSmile">
+              <div class="showcase-media">
+                <video data-autoplay data-clip-start="0.76" data-clip-end="0.98" muted loop playsinline preload="none">
+                  <source src="videos/doc-vic.mp4" type="video/mp4">
+                </video>
+              </div>
+            </a>
+
+            <a class="showcase-card" href="https://benedet.vercel.app/" target="_blank" rel="noopener" aria-label="Visitar Corporación Educativa Benedetti">
+              <div class="showcase-media">
+                <video data-autoplay data-clip-start="0.76" data-clip-end="0.98" muted loop playsinline preload="none">
+                  <source src="videos/benedec.mp4" type="video/mp4">
+                </video>
+              </div>
+            </a>
+
+            <!-- Duplicado para loop infinito continuo -->
+            <a class="showcase-card" href="https://drvictor-delta.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <div class="showcase-media">
+                <video data-autoplay data-clip-start="0.51" data-clip-end="0.75" muted loop playsinline preload="none">
+                  <source src="videos/doc-vic.mp4" type="video/mp4">
+                </video>
+              </div>
+            </a>
+
+            <a class="showcase-card" href="https://benedet.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <div class="showcase-media">
+                <video data-autoplay data-clip-start="0.51" data-clip-end="0.75" muted loop playsinline preload="none">
+                  <source src="videos/benedec.mp4" type="video/mp4">
+                </video>
+              </div>
+            </a>
+
+            <a class="showcase-card" href="https://drvictor-delta.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <div class="showcase-media">
+                <video data-autoplay data-clip-start="0.76" data-clip-end="0.98" muted loop playsinline preload="none">
+                  <source src="videos/doc-vic.mp4" type="video/mp4">
+                </video>
+              </div>
+            </a>
+
+            <a class="showcase-card" href="https://benedet.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <div class="showcase-media">
+                <video data-autoplay data-clip-start="0.76" data-clip-end="0.98" muted loop playsinline preload="none">
+                  <source src="videos/benedec.mp4" type="video/mp4">
+                </video>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 2: CLIENT LOGOS DUAL MARQUEE
+         ==================================================================== -->
+    <section class="client-logo-section" aria-label="Logos de clientes">
+      <!-- Row 1 -->
+      <div class="marquee-wrap">
+        <div class="marquee-track marquee-track--left">
+          <div class="client-logo-item"><img src="images/clients/logo-drvicsmile-white.png" alt="Dr. VicSmile" loading="lazy"></div>
+          <div class="client-logo-item"><img src="images/clients/logo-benedet-white.png" alt="Corporación Educativa Benedetti" loading="lazy"></div>
+          <div class="client-logo-item"><img src="images/clients/logo-drvicsmile-white.png" alt="Dr. VicSmile" loading="lazy"></div>
+          <div class="client-logo-item"><img src="images/clients/logo-benedet-white.png" alt="Corporación Educativa Benedetti" loading="lazy"></div>
+          <div class="client-logo-item"><img src="images/clients/logo-drvicsmile-white.png" alt="Dr. VicSmile" loading="lazy"></div>
+          <div class="client-logo-item"><img src="images/clients/logo-benedet-white.png" alt="Corporación Educativa Benedetti" loading="lazy"></div>
+          <div class="client-logo-item"><img src="images/clients/logo-drvicsmile-white.png" alt="Dr. VicSmile" loading="lazy"></div>
+          <div class="client-logo-item"><img src="images/clients/logo-benedet-white.png" alt="Corporación Educativa Benedetti" loading="lazy"></div>
+          <!-- Duplicate -->
+          <div class="client-logo-item" aria-hidden="true"><img src="images/clients/logo-drvicsmile-white.png" alt="" loading="lazy"></div>
+          <div class="client-logo-item" aria-hidden="true"><img src="images/clients/logo-benedet-white.png" alt="" loading="lazy"></div>
+          <div class="client-logo-item" aria-hidden="true"><img src="images/clients/logo-drvicsmile-white.png" alt="" loading="lazy"></div>
+          <div class="client-logo-item" aria-hidden="true"><img src="images/clients/logo-benedet-white.png" alt="" loading="lazy"></div>
+          <div class="client-logo-item" aria-hidden="true"><img src="images/clients/logo-drvicsmile-white.png" alt="" loading="lazy"></div>
+          <div class="client-logo-item" aria-hidden="true"><img src="images/clients/logo-benedet-white.png" alt="" loading="lazy"></div>
+          <div class="client-logo-item" aria-hidden="true"><img src="images/clients/logo-drvicsmile-white.png" alt="" loading="lazy"></div>
+          <div class="client-logo-item" aria-hidden="true"><img src="images/clients/logo-benedet-white.png" alt="" loading="lazy"></div>
+        </div>
+      </div>
+
+      <!-- Row 2 (Opposite Direction) -->
+      <div class="marquee-wrap">
+        <div class="marquee-track marquee-track--right">
+          <div class="client-logo-item"><img src="images/clients/logo-benedet-white.png" alt="Corporación Educativa Benedetti" loading="lazy"></div>
+          <div class="client-logo-item"><img src="images/clients/logo-drvicsmile-white.png" alt="Dr. VicSmile" loading="lazy"></div>
+          <div class="client-logo-item"><img src="images/clients/logo-benedet-white.png" alt="Corporación Educativa Benedetti" loading="lazy"></div>
+          <div class="client-logo-item"><img src="images/clients/logo-drvicsmile-white.png" alt="Dr. VicSmile" loading="lazy"></div>
+          <div class="client-logo-item"><img src="images/clients/logo-benedet-white.png" alt="Corporación Educativa Benedetti" loading="lazy"></div>
+          <div class="client-logo-item"><img src="images/clients/logo-drvicsmile-white.png" alt="Dr. VicSmile" loading="lazy"></div>
+          <div class="client-logo-item"><img src="images/clients/logo-benedet-white.png" alt="Corporación Educativa Benedetti" loading="lazy"></div>
+          <div class="client-logo-item"><img src="images/clients/logo-drvicsmile-white.png" alt="Dr. VicSmile" loading="lazy"></div>
+          <!-- Duplicate -->
+          <div class="client-logo-item" aria-hidden="true"><img src="images/clients/logo-benedet-white.png" alt="" loading="lazy"></div>
+          <div class="client-logo-item" aria-hidden="true"><img src="images/clients/logo-drvicsmile-white.png" alt="" loading="lazy"></div>
+          <div class="client-logo-item" aria-hidden="true"><img src="images/clients/logo-benedet-white.png" alt="" loading="lazy"></div>
+          <div class="client-logo-item" aria-hidden="true"><img src="images/clients/logo-drvicsmile-white.png" alt="" loading="lazy"></div>
+          <div class="client-logo-item" aria-hidden="true"><img src="images/clients/logo-benedet-white.png" alt="" loading="lazy"></div>
+          <div class="client-logo-item" aria-hidden="true"><img src="images/clients/logo-drvicsmile-white.png" alt="" loading="lazy"></div>
+          <div class="client-logo-item" aria-hidden="true"><img src="images/clients/logo-benedet-white.png" alt="" loading="lazy"></div>
+          <div class="client-logo-item" aria-hidden="true"><img src="images/clients/logo-drvicsmile-white.png" alt="" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3: OKTØ SHOWREEL (BENEDET + DR. VICSMILE)
+         ==================================================================== -->
+    <section class="showreel-section" id="showreel" aria-label="OKTØ Showreel">
+      <div class="container">
+        <div class="showreel-frame showreel-stage reveal" id="oktoShowreel" data-scene="0" role="region" aria-label="Showreel de proyectos OKTØ">
+          <!-- Fondo degradado azul luminoso animado -->
+          <div class="showreel-bg" aria-hidden="true">
+            <span class="showreel-orb showreel-orb--1"></span>
+            <span class="showreel-orb showreel-orb--2"></span>
+            <span class="showreel-orb showreel-orb--3"></span>
+          </div>
+
+          <!-- Pantalla flotante 1: Dr. VicSmile -->
+          <a class="showreel-screen showreel-screen--vic" href="https://drvictor-delta.vercel.app/" target="_blank" rel="noopener" aria-label="Visitar Dr. VicSmile">
+            <video data-autoplay muted loop playsinline preload="none">
+              <source src="videos/doc-vic.mp4" type="video/mp4">
+            </video>
+          </a>
+
+          <!-- Pantalla flotante 2: Benedet -->
+          <a class="showreel-screen showreel-screen--benedet" href="https://benedet.vercel.app/" target="_blank" rel="noopener" aria-label="Visitar Corporación Educativa Benedetti">
+            <video data-autoplay muted loop playsinline preload="none">
+              <source src="videos/benedec.mp4" type="video/mp4">
+            </video>
+          </a>
+
+          <!-- Sello OKTØ sutil en escena de cierre -->
+          <div class="showreel-brand" aria-hidden="true">
+            <img src="images/brand/logo-okto.png" alt="">
+          </div>
+
+          <!-- Etiqueta del proyecto activo + control de reproducción -->
+          <div class="showreel-caption" id="showreelCaption">OKTØ · SHOWREEL</div>
+          <button type="button" class="showreel-badge" id="showreelToggle" aria-label="Pausar o reanudar Showreel">
+            <span id="showreelToggleLabel">❚❚ Showreel</span>
+          </button>
+
+          <!-- Barra de progreso del showreel -->
+          <div class="showreel-progress" aria-hidden="true">
+            <span id="showreelProgressBar"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4: STORYTELLING POR SCROLL — ¿POR QUÉ OKTO? (PÁRRAFOS SUPERPUESTOS)
+         ==================================================================== -->
+    <section class="statement-section okto-story-section" id="por-que-okto" aria-labelledby="whyOktoHeading">
+      <div class="okto-story-runway" id="oktoStoryRunway">
+        <div class="okto-story-sticky">
+          <div class="container">
+            <div class="statement-inner okto-story">
+              <h2 class="okto-story_heading" id="whyOktoHeading">¿POR QUÉ OKTO?</h2>
+
+              <div class="okto-story_deck" id="oktoStoryDeck">
+                <div class="okto-story_slide is-active" data-okto-slide="0">
+                  <p class="statement-text" data-okto-words>
+                    En OKTO creemos que cada gran idea necesita diferentes perspectivas, habilidades y soluciones para convertirse en algo extraordinario.
+                  </p>
+                </div>
+
+                <div class="okto-story_slide is-upcoming" data-okto-slide="1">
+                  <p class="statement-text" data-okto-words>
+                    Nos inspiramos en el pulpo, un animal reconocido por su inteligencia, versatilidad y capacidad de adaptación. Sus ocho brazos representan nuestra forma de trabajar: atender diferentes áreas, conectar ideas y desarrollar múltiples soluciones de manera coordinada y eficiente.
+                  </p>
+                </div>
+
+                <div class="okto-story_slide is-upcoming" data-okto-slide="2">
+                  <p class="statement-text" data-okto-words>
+                    Así como cada tentáculo cumple una función, en OKTO integramos diseño, tecnología, estrategia, creatividad y desarrollo para construir experiencias digitales que respondan a las necesidades de cada negocio.
+                  </p>
+                </div>
+
+                <div class="okto-story_slide is-upcoming" data-okto-slide="3">
+                  <p class="statement-text" data-okto-words>
+                    Elegimos este concepto porque representa lo que somos: un equipo multidisciplinario, capaz de adaptarse a distintos desafíos y transformar ideas en soluciones digitales funcionales, creativas y únicas.
+                  </p>
+                </div>
+
+                <div class="okto-story_slide is-upcoming" data-okto-slide="4">
+                  <p class="statement-text statement-text--closing" data-okto-words>
+                    Somos OKTO: ocho brazos, múltiples habilidades y un mismo objetivo, impulsar negocios a través del mundo digital.
+                  </p>
+                </div>
+
+                <!-- Cierre final: Logo completo OKTØ con pulpo -->
+                <div class="okto-story_slide okto-story_slide--brand is-upcoming" data-okto-slide="5">
+                  <div class="okto-story_finale">
+                    <div class="okto-story_finale-glow" aria-hidden="true"></div>
+                    <img class="okto-story_finale-logo" src="images/brand/logo-okto-loader.png" alt="OKTØ" width="503" height="437" loading="lazy">
+                    <span class="okto-tagline">HACEMOS TU WEB REALIDAD</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================
+       CIERRE / FUNDADOR Y COLABORADOR
+       ====================================================================== -->
+  <footer class="founder-footer" id="equipo" aria-label="Fundador y Colaborador">
+    <div class="container">
+      <div class="founder-row reveal">
+        <div class="founder-mark">
+          <div class="founder-logo-wrap">
+            <img class="founder-logo" src="images/brand/logo-ale-white.png" alt="Ale" loading="lazy">
+          </div>
+          <span class="founder-role">Fundador</span>
+        </div>
+
+        <span class="founder-divider" aria-hidden="true"></span>
+
+        <div class="founder-mark">
+          <div class="founder-logo-wrap">
+            <img class="founder-logo founder-logo--collab" src="images/brand/logo-colaborador-white.png" alt="Colaborador" loading="lazy">
+          </div>
+          <span class="founder-role">Colaborador</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/hero-flow.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
